@@ -1,0 +1,1 @@
+This is a java script project, only flask's partial code is been uploaded to the repository. The code is still in development phase. In this project, we performed simulation of node's network. We created a network graph using jsnx library. Simpy simulation is been run on the network graph. The packet drops is been calculated, whenever new configuration is introduced on the graph.
